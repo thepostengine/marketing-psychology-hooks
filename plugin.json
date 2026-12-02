@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hookpsychology",
+  "version": "0.1.0",
+  "description": "Turn plausible audience friction into grounded social openings and design an honest comparison between two framings.",
+  "author": {
+    "name": "Le Moteur du Contenu",
+    "url": "https://github.com/Le-moteur-du-contenu/marketing-psychology-hooks"
+  },
+  "license": "proprietary-free-to-use",
+  "homepage": "https://github.com/Le-moteur-du-contenu/marketing-psychology-hooks",
+  "repository": "https://github.com/Le-moteur-du-contenu/marketing-psychology-hooks",
+  "keywords": [
+    "ai-marketing",
+    "ai-skills",
+    "consumer-psychology",
+    "copywriting",
+    "hook-generator",
+    "marketing-psychology"
+  ]
+}
