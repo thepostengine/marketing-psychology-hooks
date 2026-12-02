@@ -23,15 +23,15 @@ The bundled library contains 112 original hook frameworks.
 - **Codex** — Copy the unpacked skill folder to your project at `.agents/skills/hookpsychology`. Start a new project session and invoke `$hookpsychology`.
 - **Claude Code** — Copy the unpacked skill folder to your project at `.claude/skills/hookpsychology`. Start a project session and run `/hookpsychology`.
 - **Claude.ai** — With code execution enabled, upload the skill ZIP under Customize → Skills, enable it, and try the example prompt.
-- **Skills CLI** — From your project run `npx skills add Le-moteur-du-contenu/marketing-psychology-hooks --skill hookpsychology -a codex -a claude-code`. If you use the CLI, review its optional telemetry settings.
-- **Gemini CLI** — After `gemini-extension.json` is on the default branch, run `gemini extensions install https://github.com/Le-moteur-du-contenu/marketing-psychology-hooks --ref main`. Do not install the existing v0.1.0 release archive. Gallery indexing is not claimed until a public listing is verified.
-- **Codex custom marketplace** — `codex plugin marketplace add Le-moteur-du-contenu/marketing-ai-skills` after `.agents/plugins/marketplace.json` is published. This is not official OpenAI directory acceptance.
+- **Skills CLI** — From your project run `npx skills add thepostengine/marketing-psychology-hooks --skill hookpsychology -a codex -a claude-code`. If you use the CLI, review its optional telemetry settings.
+- **Gemini CLI** — After `gemini-extension.json` is on the default branch, run `gemini extensions install https://github.com/thepostengine/marketing-psychology-hooks --ref main`. Do not install the existing v0.1.0 release archive. Gallery indexing is not claimed until a public listing is verified.
+- **Codex custom marketplace** — `codex plugin marketplace add thepostengine/marketing-ai-skills` after `.agents/plugins/marketplace.json` is published. This is not official OpenAI directory acceptance.
 
 ## Skills.sh
 
 The repository root includes `skills.sh.json`. It groups this skill on a Skills.sh repository page. It does not change the skill files or the installation command. A public Skills.sh listing is separate and is not claimed until that page is verified.
 
-Verified listing: https://skills.sh/Le-moteur-du-contenu/marketing-psychology-hooks/hookpsychology
+Verified listing: https://skills.sh/thepostengine/marketing-psychology-hooks/hookpsychology
 
 ## Public preview
 
